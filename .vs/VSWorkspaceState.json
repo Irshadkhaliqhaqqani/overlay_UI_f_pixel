@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\lib",
+    "\\lib\\core",
+    "\\lib\\core\\constants",
+    "\\lib\\core\\errors",
+    "\\lib\\core\\usecases",
+    "\\lib\\core\\utils",
+    "\\lib\\data",
+    "\\lib\\domain"
+  ],
+  "SelectedNode": "\\lib\\main.dart",
+  "PreviewInSolutionExplorer": true
+}
