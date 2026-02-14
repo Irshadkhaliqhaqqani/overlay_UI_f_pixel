@@ -24,4 +24,5 @@ class WindowRepositoryImpl implements WindowRepository {
       return Left(WindowCreationFailure(e.toString()));
     }
   }
+  
 }

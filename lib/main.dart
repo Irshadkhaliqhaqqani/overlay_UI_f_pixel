@@ -1,9 +1,7 @@
 import 'dart:convert';
-
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:window_manager/window_manager.dart';
-
 import 'core/constants/app_constants.dart';
 import 'presentation/pages/main_control_panel_page.dart';
 import 'presentation/pages/overlay_page.dart';
